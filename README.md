@@ -41,3 +41,7 @@ A cleaned dataset ready for analysis.
 ## Author
 
 Abdul Wajid K
+
+GitHub: https://github.com/abdulwajid-star
+
+LinkedIn: https://linkedin.com/in/abdulwajid2003
